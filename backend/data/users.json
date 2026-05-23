@@ -1,0 +1,58 @@
+[
+  {
+    "clientId": "demo-client",
+    "displayName": "Student",
+    "createdAt": "2026-05-23T09:00:00.000Z",
+    "lastSeen": "2026-05-23T09:05:00.000Z",
+    "chatCount": 2
+  },
+  {
+    "clientId": "d394e029-24a2-4f43-a3dd-f54590b07e25",
+    "displayName": "Student",
+    "createdAt": "2026-05-23T14:52:07.225Z",
+    "lastSeen": "2026-05-23T16:22:23.637Z",
+    "chatCount": 3
+  },
+  {
+    "clientId": "9c4ceecb-fd14-4aad-8f40-41f8cfef2fd8",
+    "displayName": "Student",
+    "createdAt": "2026-05-23T14:56:28.269Z",
+    "lastSeen": "2026-05-23T17:08:51.008Z",
+    "chatCount": 6
+  },
+  {
+    "clientId": "b4e87420-6ab1-4a02-9d75-81c1504f228d",
+    "displayName": "Student",
+    "createdAt": "2026-05-23T15:22:13.377Z",
+    "lastSeen": "2026-05-23T17:06:30.852Z",
+    "chatCount": 4
+  },
+  {
+    "clientId": "debug-client",
+    "displayName": "Student",
+    "createdAt": "2026-05-23T15:25:25.483Z",
+    "lastSeen": "2026-05-23T16:25:36.636Z",
+    "chatCount": 9
+  },
+  {
+    "clientId": "9ec11b1a-37a6-402e-8459-6d612767bc80",
+    "displayName": "Student",
+    "createdAt": "2026-05-23T16:25:23.040Z",
+    "lastSeen": "2026-05-23T16:31:16.302Z",
+    "chatCount": 3
+  },
+  {
+    "clientId": "browser-test",
+    "displayName": "Student",
+    "createdAt": "2026-05-23T17:01:02.181Z",
+    "lastSeen": "2026-05-23T17:01:02.186Z",
+    "chatCount": 1
+  },
+  {
+    "clientId": "style-test",
+    "displayName": "Student",
+    "createdAt": "2026-05-23T17:04:36.436Z",
+    "lastSeen": "2026-05-23T17:04:36.439Z",
+    "chatCount": 1
+  }
+]

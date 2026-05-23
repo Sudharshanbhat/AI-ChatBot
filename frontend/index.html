@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>StudyMate AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-glow"></div>
+      <div class="brand-card">
+        <div class="brand-mark" aria-hidden="true">
+          <span class="brand-orbit"></span>
+          <span class="brand-core"></span>
+        </div>
+        <div>
+          <p class="eyebrow">AI Student Helper</p>
+          <h1>StudyMate AI</h1>
+          <p class="brand-subtitle">Learn faster with notes, quizzes, and video search.</p>
+        </div>
+      </div>
+
+      <div class="sidebar-actions">
+        <button class="action-btn primary" id="newChatBtn" type="button">New Chat</button>
+        <button class="action-btn subtle" id="clearHistoryBtn" type="button">Clear History</button>
+      </div>
+
+      <section class="sidebar-panel">
+        <div class="panel-heading">
+          <span>Chat History</span>
+          <span class="panel-count" id="historyCount">0</span>
+        </div>
+        <div class="history-list" id="historyList"></div>
+      </section>
+
+      <section class="sidebar-panel tip-panel">
+        <p class="tip-title">Quick ideas</p>
+        <p class="tip-text">Ask for study explanations, generate a quiz, search YouTube tutorials, or create short revision notes.</p>
+      </section>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <button class="icon-btn mobile-toggle" id="sidebarToggle" type="button" aria-label="Toggle sidebar">☰</button>
+        <div class="topbar-title">
+          <span class="status-dot"></span>
+          <div>
+            <p class="topbar-kicker">Study assistant</p>
+            <h2>StudyMate AI</h2>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button class="pill-btn" id="voiceReplyToggle" type="button" aria-pressed="false">Voice reply: Off</button>
+          <button class="pill-btn ghost" id="statusPill" type="button" disabled>Ready</button>
+        </div>
+      </header>
+
+      <section class="chat-shell">
+        <div class="welcome-card" id="welcomeCard">
+          <div>
+            <p class="eyebrow">Welcome back</p>
+            <h3>Ask anything about your studies.</h3>
+          </div>
+          <p>
+            Get explanations, revision notes, quiz questions, and educational YouTube videos from one place.
+          </p>
+          <div class="feature-tags">
+            <button class="feature-tag" type="button" data-feature="chat">AI chat</button>
+            <button class="feature-tag" type="button" data-feature="notes">Notes</button>
+            <button class="feature-tag" type="button" data-feature="quiz">Quiz</button>
+            <button class="feature-tag" type="button" data-feature="youtube">YouTube search</button>
+            <button class="feature-tag" type="button" data-feature="voice">Voice input</button>
+          </div>
+        </div>
+
+        <div class="conversation" id="conversation" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-shell">
+        <div class="composer-tools">
+          <button class="tool-btn" id="pdfBtn" type="button">Upload PDF</button>
+          <input type="file" id="pdfInput" accept="application/pdf" hidden />
+          <button class="tool-btn mic" id="micBtn" type="button">🎙 Voice input</button>
+          <label class="toggle-switch" title="Dark mode">
+            <input type="checkbox" id="darkToggle" />
+            <span class="toggle-track"></span>
+            <span class="toggle-label">Dark mode</span>
+          </label>
+        </div>
+
+        <div class="composer-row">
+          <textarea
+            id="messageInput"
+            rows="1"
+            placeholder="Ask a question, request notes, create a quiz, or search for a video..."
+            autocomplete="off"
+            spellcheck="true"
+          ></textarea>
+          <button class="send-btn" id="sendBtn" type="button">
+            <span class="send-label">Send</span>
+            <span class="send-spinner" aria-hidden="true"></span>
+          </button>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <div class="loading-overlay" id="loadingOverlay" hidden>
+    <div class="loading-card">
+      <div class="spinner"></div>
+      <p>Thinking...</p>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="assertive" aria-atomic="true"></div>
+
+  <template id="messageTemplate">
+    <article class="exchange">
+      <div class="bubble user-bubble">
+        <div class="avatar user-avatar">U</div>
+        <div class="bubble-body">
+          <div class="bubble-meta">
+            <span class="bubble-role">You</span>
+            <span class="bubble-time"></span>
+          </div>
+          <div class="bubble-text"></div>
+        </div>
+      </div>
+      <div class="bubble assistant-bubble">
+        <div class="avatar assistant-avatar">AI</div>
+        <div class="bubble-body">
+          <div class="bubble-meta">
+            <span class="bubble-role"></span>
+            <div class="bubble-actions">
+              <button class="mini-btn copy-btn" type="button">Copy</button>
+            </div>
+          </div>
+          <div class="bubble-text"></div>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
